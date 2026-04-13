@@ -1,0 +1,7 @@
+{
+  "name": "FitAI - Smart Workout Detector",
+  "description": "An AI-powered fitness application using computer vision to detect exercises, count reps, and analyze form quality in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
